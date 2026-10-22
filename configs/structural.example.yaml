@@ -1,0 +1,5 @@
+component_weights:
+  CHANGE_ME_COMPONENT_A: 1.0
+bias: 0.0
+lower_bound: null
+

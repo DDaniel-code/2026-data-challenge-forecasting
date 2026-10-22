@@ -1,0 +1,13 @@
+numpy>=1.24,<3
+pandas>=2.0,<4
+scikit-learn>=1.3,<2
+scipy>=1.10,<2
+PyYAML>=6,<7
+joblib>=1.3,<2
+pytest>=8,<9
+
+# Optional; install only for the corresponding experiments.
+# lightgbm>=4,<5
+# catboost>=1.2,<2
+# torch>=2.2,<3
+

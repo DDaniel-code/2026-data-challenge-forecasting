@@ -1,0 +1,19 @@
+seed: 42
+history_length: 72
+forecast_length: 144
+horizons: [1, 6, 24, 48]
+cv:
+  development_folds: 3
+  final_folds: 5
+features:
+  rolling_windows: [3, 6, 12, 24, 48]
+  thresholds: [0.0, 0.5, 1.0]
+  circular_periods: {}
+  interactions: []
+runtime:
+  cpu_threads: 4
+  heavy_jobs_parallel: 1
+  dataloader_workers: 0
+  neural_batch_size: 16
+output_dir: artifacts/synthetic/default
+

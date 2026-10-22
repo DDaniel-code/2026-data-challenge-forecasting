@@ -1,0 +1,12 @@
+model: gru
+mode: shared_trajectory
+hidden_dim: 48
+dropout: 0.15
+epochs: 40
+patience: 6
+batch_size: 16
+learning_rate: 0.001
+gradient_clip: 1.0
+dataloader_workers: 0
+device: auto
+

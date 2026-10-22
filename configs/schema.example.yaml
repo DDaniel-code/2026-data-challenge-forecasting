@@ -1,0 +1,35 @@
+# Copy to schema.local.yaml (gitignored), then replace every CHANGE_ME value.
+entity_col: CHANGE_ME_ENTITY_COLUMN
+time_col: CHANGE_ME_TIME_COLUMN
+known_future_cols:
+  - CHANGE_ME_KNOWN_FUTURE_COLUMN
+observed_history_cols:
+  - CHANGE_ME_HISTORY_ONLY_COLUMN
+# The target column may also be listed above when it is observed only during history.
+target_col: CHANGE_ME_TARGET_COLUMN
+component_cols: []
+stratify_cols: []
+directional_periods: {}
+# Optional global numeric stress thresholds and known-future interaction pairs.
+thresholds: []
+interactions: []
+# Columns that may exist in source files but must never be configured as inputs.
+prohibited_feature_cols: []
+# Optional: reconstruct a derived target-like history channel from generic components.
+# Component names and weights are user-supplied; no formula is built into the framework.
+history_target_reconstruction:
+  enabled: false
+  component_cols: []
+  weights: []
+  bias: 0.0
+  lower_bound: null
+  lags: [1, 3, 6, 24, 48]
+# Optional locally-derived lags from allowlisted raw history variables.
+# Raw/precomputed lag columns are not required and are ignored unless configured as a base input.
+history_lag_derivations: []
+# Example:
+# history_lag_derivations:
+#   - source_col: CHANGE_ME_HISTORY_ONLY_COLUMN
+#     lags: [1, 3, 6, 24, 48]
+#     add_missing_indicators: true
+time_is_integer_index: true

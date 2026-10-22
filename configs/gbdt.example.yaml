@@ -1,0 +1,22 @@
+model: extra_trees
+mode: shared_trajectory
+params:
+  n_estimators: 160
+  max_depth: 12
+  min_samples_leaf: 2
+  max_features: 0.8
+  n_jobs: 4
+  random_state: 42
+optional_models:
+  lightgbm:
+    n_estimators: 300
+    learning_rate: 0.04
+    num_leaves: 31
+    n_jobs: 4
+  catboost:
+    iterations: 300
+    depth: 6
+    learning_rate: 0.04
+    thread_count: 4
+    verbose: false
+

@@ -1,0 +1,51 @@
+version: 1
+seed: 42
+history_length: 72
+forecast_length: 144
+horizons: [1, 6, 24, 48]
+runtime:
+  cpu_threads: 4
+  heavy_jobs_parallel: 1
+features:
+  rolling_windows: [3, 6, 12, 24, 48]
+  thresholds: []
+  interactions: []
+models:
+  extra_trees:
+    parameters:
+      n_estimators: 180
+      max_depth: 12
+      min_samples_leaf: 2
+      max_features: 0.8
+      n_jobs: 4
+      random_state: 42
+  lightgbm:
+    parameters:
+      n_estimators: 300
+      learning_rate: 0.04
+      num_leaves: 31
+      n_jobs: 4
+      random_state: 42
+  catboost:
+    parameters:
+      iterations: 300
+      depth: 6
+      learning_rate: 0.04
+      thread_count: 4
+      random_seed: 42
+      verbose: false
+selected_models: [extra_trees, lightgbm, catboost]
+feature_set_map:
+  extra_trees: {h1: stress, h6: stress, h24: stress, h48: stress}
+  lightgbm: {h1: basic, h6: basic, h24: basic, h48: stress}
+  catboost: {h1: basic, h6: basic, h24: stress, h48: stress}
+formulation_map:
+  extra_trees: {h1: H, h6: H, h24: H, h48: H}
+  lightgbm: {h1: S, h6: H, h24: H, h48: H}
+  catboost: {h1: S, h6: H, h24: H, h48: H}
+ensemble_weights:
+  h1: {extra_trees: 0.6158535408870676, lightgbm: 0.31168484998383494, catboost: 0.07246160912909753}
+  h6: {extra_trees: 0.6522777230544913, lightgbm: 0.3477222769455088, catboost: 0.0}
+  h24: {extra_trees: 0.5181077072865714, lightgbm: 0.0005008721166528673, catboost: 0.48139142059677575}
+  h48: {extra_trees: 0.005747922877980954, lightgbm: 0.5681523191563651, catboost: 0.426099757965654}
+lower_bound: 0.0

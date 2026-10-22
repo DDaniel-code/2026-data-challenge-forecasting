@@ -1,0 +1,24 @@
+entity_col: entity_id
+time_col: hour
+known_future_cols:
+  - forcing
+  - temperature
+  - direction
+observed_history_cols:
+  - response
+  - auxiliary
+target_col: target
+component_cols:
+  - component_a
+  - component_b
+stratify_cols:
+  - group
+directional_periods:
+  direction: 360.0
+thresholds:
+  - 0.2
+  - 0.6
+interactions:
+  - [forcing, temperature]
+prohibited_feature_cols: []
+time_is_integer_index: true

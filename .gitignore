@@ -1,0 +1,25 @@
+# Data, outputs, and private configuration
+artifacts/
+data/
+dataset/
+logs/
+*.csv
+*.parquet
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.ckpt
+*.local.yaml
+*.local.yml
+.env
+
+# Local tooling and generated files
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.DS_Store
+synthetic_panel.csv
