@@ -1,4 +1,4 @@
-# 2026 Data Challenge — Leakage-Safe Multi-Horizon Forecasting
+# 2026 INFORMS Data Challenge — Leakage-Safe Multi-Horizon Forecasting
 
 This repository contains the public implementation of an entity-level, multi-horizon forecasting
 solution developed for a 2026 data challenge. It forecasts a non-negative target at multiple lead
