@@ -34,6 +34,14 @@ The final physical constraint is a lower-bound projection:
 prediction = max(ensemble_prediction, 0)
 ~~~
 
+## System architecture
+
+![System architecture: a validated panel, leakage-safe features, three tree models and a frozen per-horizon blend](docs/architecture.svg)
+
+Solid arrows are the inference path: a validated panel, three groups of features built only from what is known at the
+forecast origin, three tree models, and a per-horizon blend whose weights are fixed before inference. The dashed part
+is used in development only: entity-disjoint folds give out-of-fold predictions, and blend weights are fitted on those.
+
 ## Frozen modeling parameters
 
 | Component | Frozen setting |
