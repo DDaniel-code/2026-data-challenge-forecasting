@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 532" width="1000" height="532" font-family="'Inter Tight','Helvetica Neue',Helvetica,Arial,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-labelledby="t d"><title id="t">Multi-Horizon Forecasting: system overview</title><desc id="d">Hourly forecasts 1, 6, 24 and 48 hours ahead, per entity, from a frozen blend of three tree models.</desc><defs><marker id="tip" viewBox="0 0 10 10" refX="8.4" refY="5" markerWidth="8.5" markerHeight="8.5" orient="auto"><path d="M1 1.2L9 5L1 8.8z" fill="#26343b"/></marker></defs><rect x="0.5" y="0.5" width="999" height="531" rx="14" fill="#fdfdfb" stroke="#d5dcdf"/>
+<text x="30" y="46" font-size="25" font-weight="700" letter-spacing="-0.5" fill="#10171b">Multi-Horizon Forecasting</text>
+<text x="354" y="45" font-size="14" fill="#5b6b73">Hourly forecasts 1, 6, 24 and 48 hours ahead, per entity, from a frozen blend of three tree models.</text>
+<rect x="24" y="84" width="212" height="386" rx="14" fill="#eef4fb" stroke="#2a6db0" stroke-width="2"/>
+<text x="40" y="109" font-size="15" font-weight="700" fill="#2a6db0">Data</text>
+<rect x="260" y="84" width="440" height="386" rx="14" fill="#fdf2ea" stroke="#c9541f" stroke-width="2"/>
+<text x="276" y="109" font-size="15" font-weight="700" fill="#c9541f">Features, then three models</text>
+<rect x="744" y="84" width="232" height="386" rx="14" fill="#ecf6f0" stroke="#2b8760" stroke-width="2"/>
+<text x="760" y="109" font-size="15" font-weight="700" fill="#2b8760">Forecast</text>
+<path d="M130.0 205.0 L130.0 258.0" fill="none" stroke="#26343b" stroke-width="1.6" marker-end="url(#tip)"/>
+<path d="M220.0 300.0 L279.1 300.0" fill="none" stroke="#26343b" stroke-width="1.6" marker-end="url(#tip)"/>
+<path d="M220.0 300.0 L239.0 300.0 Q248.0 300.0 248.0 291.0 L248.0 179.0 Q248.0 170.0 257.0 170.0 L285.9 170.0" fill="none" stroke="#26343b" stroke-width="1.6" marker-end="url(#tip)"/>
+<path d="M434.1 170.0 L469.0 170.0 Q478.0 170.0 478.0 161.0 L478.0 159.0 Q478.0 150.0 487.0 150.0 L510.0 150.0" fill="none" stroke="#26343b" stroke-width="1.6" marker-end="url(#tip)"/>
+<path d="M434.1 170.0 L469.0 170.0 Q478.0 170.0 478.0 179.0 L478.0 236.0 Q478.0 245.0 487.0 245.0 L510.0 245.0" fill="none" stroke="#26343b" stroke-width="1.6" marker-end="url(#tip)"/>
+<path d="M440.9 300.0 L469.0 300.0 Q478.0 300.0 478.0 291.0 L478.0 254.0 Q478.0 245.0 487.0 245.0 L510.0 245.0" fill="none" stroke="#26343b" stroke-width="1.6" marker-end="url(#tip)"/>
+<path d="M440.9 300.0 L469.0 300.0 Q478.0 300.0 478.0 309.0 L478.0 331.0 Q478.0 340.0 487.0 340.0 L510.0 340.0" fill="none" stroke="#26343b" stroke-width="1.6" marker-end="url(#tip)"/>
+<path d="M670.0 150.0 L708.0 150.0 Q714.0 150.0 714.0 156.0 L714.0 156.0 Q714.0 162.0 720.0 162.0 L783.4 162.0" fill="none" stroke="#26343b" stroke-width="1.6" marker-end="url(#tip)"/>
+<path d="M670.0 245.0 L705.0 245.0 Q714.0 245.0 714.0 236.0 L714.0 171.0 Q714.0 162.0 723.0 162.0 L783.4 162.0" fill="none" stroke="#26343b" stroke-width="1.6" marker-end="url(#tip)"/>
+<path d="M670.0 340.0 L705.0 340.0 Q714.0 340.0 714.0 331.0 L714.0 171.0 Q714.0 162.0 723.0 162.0 L783.4 162.0" fill="none" stroke="#26343b" stroke-width="1.6" marker-end="url(#tip)"/>
+<path d="M444.6 420.0 L721.0 420.0 Q730.0 420.0 730.0 411.0 L730.0 193.0 Q730.0 184.0 739.0 184.0 L783.4 184.0" fill="none" stroke="#26343b" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#tip)"/>
+<path d="M860.0 197.0 L860.0 253.0" fill="none" stroke="#26343b" stroke-width="1.6" marker-end="url(#tip)"/>
+<path d="M860.0 337.0 L860.0 388.0" fill="none" stroke="#26343b" stroke-width="1.6" marker-end="url(#tip)"/>
+<path d="M55.0 144.0V196.0A75.0 9 0 0 0 205.0 196.0V144.0" fill="#ffffff" stroke="#10171b" stroke-width="1.5"/><ellipse cx="130" cy="144.0" rx="75.0" ry="9" fill="#ffffff" stroke="#10171b" stroke-width="1.5"/>
+<text x="130" y="172" text-anchor="middle" font-size="15" font-weight="650" fill="#10171b">Entity panel</text>
+<text x="130" y="190" text-anchor="middle" font-size="12.5" fill="#44545c">72 h of history</text>
+<path d="M130 258.0L220.0 300L130 342.0L40.0 300z" fill="#fff4cc" stroke="#10171b" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="130" y="297" text-anchor="middle" font-size="15" font-weight="650" fill="#10171b">Validation</text>
+<text x="130" y="315" text-anchor="middle" font-size="12.5" fill="#44545c">rows, order, finite</text>
+<rect x="285.875" y="143.0" width="148.25" height="54" rx="9" fill="#ffffff" stroke="#10171b" stroke-width="1.5"/>
+<text x="360" y="167" text-anchor="middle" font-size="15" font-weight="650" fill="#10171b">History features</text>
+<text x="360" y="185" text-anchor="middle" font-size="12.5" fill="#44545c">before the cutoff only</text>
+<rect x="279.125" y="273.0" width="161.75" height="54" rx="9" fill="#ffffff" stroke="#10171b" stroke-width="1.5"/>
+<text x="360" y="297" text-anchor="middle" font-size="15" font-weight="650" fill="#10171b">Future covariates</text>
+<text x="360" y="315" text-anchor="middle" font-size="12.5" fill="#44545c">known ahead, 3 to 48 h</text>
+<ellipse cx="590" cy="150" rx="80.0" ry="31.0" fill="#fbdcd4" stroke="#10171b" stroke-width="1.5"/>
+<text x="590" y="147" text-anchor="middle" font-size="15" font-weight="650" fill="#10171b">Extra Trees</text>
+<text x="590" y="165" text-anchor="middle" font-size="12.5" fill="#44545c">180 trees</text>
+<ellipse cx="590" cy="245" rx="80.0" ry="31.0" fill="#fbdcd4" stroke="#10171b" stroke-width="1.5"/>
+<text x="590" y="242" text-anchor="middle" font-size="15" font-weight="650" fill="#10171b">LightGBM</text>
+<text x="590" y="260" text-anchor="middle" font-size="12.5" fill="#44545c">300 trees</text>
+<ellipse cx="590" cy="340" rx="80.0" ry="31.0" fill="#fbdcd4" stroke="#10171b" stroke-width="1.5"/>
+<text x="590" y="337" text-anchor="middle" font-size="15" font-weight="650" fill="#10171b">CatBoost</text>
+<text x="590" y="355" text-anchor="middle" font-size="12.5" fill="#44545c">300 iterations</text>
+<rect x="275.385" y="393.0" width="169.22999999999996" height="54" rx="9" fill="#ffffff" stroke="#10171b" stroke-width="1.5"/>
+<text x="360" y="417" text-anchor="middle" font-size="15" font-weight="650" fill="#10171b">Entity-disjoint folds</text>
+<text x="360" y="435" text-anchor="middle" font-size="12.5" fill="#44545c">development only</text>
+<rect x="783.4175" y="143.0" width="153.16500000000002" height="54" rx="9" fill="#ffffff" stroke="#10171b" stroke-width="1.5"/>
+<text x="860" y="167" text-anchor="middle" font-size="15" font-weight="650" fill="#10171b">Per-horizon blend</text>
+<text x="860" y="185" text-anchor="middle" font-size="12.5" fill="#44545c">weights frozen</text>
+<path d="M860 253.0L940.0 295L860 337.0L780.0 295z" fill="#fff4cc" stroke="#10171b" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="860" y="292" text-anchor="middle" font-size="15" font-weight="650" fill="#10171b">Zero clip</text>
+<text x="860" y="310" text-anchor="middle" font-size="12.5" fill="#44545c">no negatives</text>
+<rect x="793.875" y="388.0" width="132.25" height="54" rx="9" fill="#cdecd9" stroke="#10171b" stroke-width="1.5"/>
+<text x="860" y="412" text-anchor="middle" font-size="15" font-weight="650" fill="#10171b">Forecasts</text>
+<text x="860" y="430" text-anchor="middle" font-size="12.5" fill="#44545c">+1, +6, +24, +48 h</text>
+<text x="564.5" y="424.5" text-anchor="middle" font-size="12.5" font-style="italic" fill="#2f3d44" stroke="#fdf2ea" stroke-width="6" stroke-linejoin="round" paint-order="stroke">fits the weights once</text>
+<text x="30" y="506" font-size="13.5"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="16.5" font-weight="600" fill="#10171b">4</tspan><tspan dx="7" fill="#5b6b73">horizons</tspan></text>
+<text x="126" y="506" font-size="13.5"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="16.5" font-weight="600" fill="#10171b">3</tspan><tspan dx="7" fill="#5b6b73">tree models</tspan></text>
+<text x="242" y="506" font-size="13.5"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="16.5" font-weight="600" fill="#10171b">0</tspan><tspan dx="7" fill="#5b6b73">evaluation entities seen in training</tspan></text>
+<text x="878" y="506" font-size="12.5" fill="#5b6b73">what people see</text>
+<rect x="847.5" y="495.0" width="24" height="13" rx="9" fill="#cdecd9" stroke="#10171b" stroke-width="1.2"/>
+<text x="766" y="506" font-size="12.5" fill="#5b6b73">stored data</text>
+<path d="M735.625 497.1666666666667V505.8333333333333A12.0 2.1666666666666665 0 0 0 759.625 505.8333333333333V497.1666666666667" fill="#ffffff" stroke="#10171b" stroke-width="1.2"/><ellipse cx="747.625" cy="497.1666666666667" rx="12.0" ry="2.1666666666666665" fill="#ffffff" stroke="#10171b" stroke-width="1.2"/>
+<text x="672" y="506" font-size="12.5" fill="#5b6b73">a check</text>
+<path d="M654.0 495.0L666.0 501.5L654.0 508.0L642.0 501.5z" fill="#fff4cc" stroke="#10171b" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="539" y="506" font-size="12.5" fill="#5b6b73">a model inside</text>
+<ellipse cx="520.875" cy="501.5" rx="12.0" ry="6.5" fill="#fbdcd4" stroke="#10171b" stroke-width="1.2"/>
+</svg>

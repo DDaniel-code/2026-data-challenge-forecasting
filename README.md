@@ -5,6 +5,8 @@ solution developed for a 2026 data challenge. It forecasts a non-negative target
 times while enforcing a strict information boundary between observed target-side history and the
 future prediction window.
 
+![Multi-horizon forecasting on one page: a validated entity panel, history features and future covariates, three tree models, and a frozen per-horizon blend clipped at zero](docs/overview.svg)
+
 ## Problem
 
 The forecasting task is a grouped hourly panel problem. For each entity and forecast origin, the
@@ -35,6 +37,8 @@ prediction = max(ensemble_prediction, 0)
 ~~~
 
 ## System architecture
+
+The drawing at the top is the short version; this one shows every part.
 
 ![System architecture: a validated panel, leakage-safe features, three tree models and a frozen per-horizon blend](docs/architecture.svg)
 
